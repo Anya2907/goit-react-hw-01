@@ -1,0 +1,33 @@
+.table {
+  width: 700px;
+
+  border-collapse: collapse;
+  margin: 0 auto;
+  margin-bottom: 20px;
+}
+
+.thead {
+  background-color: #2f2f2f;
+  color: white;
+}
+
+.th {
+  padding: 5px;
+  font-size: 18px;
+  font-weight: 700;
+  border: 2px solid #1a1a1a;
+}
+
+.tr:nth-child(even) {
+  background-color: #d3d3d3;
+}
+.tr:nth-child(odd) {
+  background-color: #f3f3f3;
+}
+
+.td {
+  padding: 5px;
+  text-align: center;
+  font-size: 16px;
+  border: 1px solid #2a2a2a;
+}

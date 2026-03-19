@@ -1,0 +1,72 @@
+.container {
+  width: 300px;
+  border: 2px solid black;
+  border-radius: 10px;
+  margin: 0 auto;
+  padding-top: 10px;
+  background-color: rgba(199, 195, 195, 0.141);
+  margin-bottom: 20px;
+}
+
+.user {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.tag,
+.location {
+  color: #888;
+}
+
+.image {
+  display: block;
+  width: 100px;
+  margin: 0 auto;
+  background-color: black;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.name {
+  color: black;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.list {
+  display: flex;
+  border-top: 2px solid #626161;
+  background-color: #d3d3d3;
+  border-radius: 0 0 10px 10px;
+  overflow: hidden;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  border-right: 2px solid #626161;
+
+  flex: 1;
+}
+
+.item:last-child {
+  border-right: none;
+}
+
+/* .list li:last-child {
+  border-right: none;
+}
+
+.list li:first-child {
+  border-left: none;
+} */
+
+.stats {
+  font-weight: 700;
+}
